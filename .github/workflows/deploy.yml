@@ -71,7 +71,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      # currently no option to customise - ibm.github.io/waiops-tech-jam/
+      # currently no option to customise - ibm-labs.github.io/waiops-tech-jam/
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
